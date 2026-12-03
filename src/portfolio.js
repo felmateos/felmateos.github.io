@@ -25,7 +25,7 @@ const greeting = {
   subTitle: emoji(
     "Sou curioso 🙈, aficionado por Ciência de Dados 🎲 e aberto para novas experiências 🚀"
   ),
-  resumeLink: "https://github.com/felmateos/USP/blob/main/RESUME/Curriculo.pdf", // Set to empty to hide the button
+  resumeLink: "https://github.com/felmateos/USP/blob/main/RESUME/Curriculo.pdf", // Set to empty to hide the button (the button downloads src/containers/greeting/resume.pdf)
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
@@ -406,6 +406,13 @@ const podcastSection = {
   display: true // Set false to hide this section, defaults to true
 };
 
+// Resume Section
+const resumeSection = {
+  title: "Currículo",
+  subtitle: "Fique à vontade para baixar meu currículo",
+  display: true // Set false to hide this section, defaults to true
+};
+
 const contactInfo = {
   title: emoji("Entre em Contato ☎️"),
   subtitle: "Sinta-se a vontade para falar comigo! 😎",
@@ -438,5 +445,6 @@ export {
   podcastSection,
   contactInfo,
   twitterDetails,
-  isHireable
+  isHireable,
+  resumeSection
 };
